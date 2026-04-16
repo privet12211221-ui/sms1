@@ -1,0 +1,6 @@
+{
+  "name": "Simple SMS Gateway",
+  "description": "A lightweight SMS gateway that provides a URL-based API for sending messages via Twilio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
